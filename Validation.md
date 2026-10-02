@@ -3,14 +3,14 @@
 Below are a set of screenshots that I took to validate my work after the website was deployed.
 
 Testing the home page:
-![Home Page Validation](https://github.com/LakkieRicardo/CS351_Project1/documentation/HomePage_Deployed.png)
+![Home Page Validation](https://raw.githubusercontent.com/LakkieRicardo/CS351_Project1/refs/heads/main/documentation/HomePage_Deployed.png)
 Testing the shop page:
-![Shop Page Validation](https://github.com/LakkieRicardo/CS351_Project1/documentation/ShopPage_Deployed.png)
+![Shop Page Validation](https://raw.githubusercontent.com/LakkieRicardo/CS351_Project1/refs/heads/main/documentation/ShopPage_Deployed.png)
 Testing that I can see the testimony, ratings, quantity in stock, etc in the product detail view:
-![Product Detail View](https://github.com/LakkieRicardo/CS351_Project1/documentation/ShopItemDetail_Deployed.png)
+![Product Detail View](https://raw.githubusercontent.com/LakkieRicardo/CS351_Project1/refs/heads/main/documentation/ShopItemDetail_Deployed.png)
 Testing the account page:
-![Account Page Validation](https://github.com/LakkieRicardo/CS351_Project1/documentation/AccountView_Deployed.png)
+![Account Page Validation](https://raw.githubusercontent.com/LakkieRicardo/CS351_Project1/refs/heads/main/documentation/AccountView_Deployed.png)
 Testing the create account view page:
-![Create Account View Validation](https://github.com/LakkieRicardo/CS351_Project1/documentation/CreateAccountView_Deployed.png)
+![Create Account View Validation](https://raw.githubusercontent.com/LakkieRicardo/CS351_Project1/refs/heads/main/documentation/CreateAccountView_Deployed.png)
 Testing the cart view:
-![Cart View Validation](https://github.com/LakkieRicardo/CS351_Project1/documentation/CartView_Deployed.png)
+![Cart View Validation](https://raw.githubusercontent.com/LakkieRicardo/CS351_Project1/refs/heads/main/documentation/CartView_Deployed.png)
