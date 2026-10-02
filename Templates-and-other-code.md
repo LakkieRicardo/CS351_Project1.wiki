@@ -3,5 +3,7 @@ I wrote almost all of the home view myself using the shop page as a model and us
 One of the major bugs that I relied on Copilot for was because of my decision related to switching to the React Router for page navigation back to no browser navigation and having it be a React SPA. Because StrictMode was still enabled, it seems like that when I would increment the number of products in the cart view it would increase by 2. Copilot found that problem and I removed strict mode and added a `normalizeCart` function which would ensure that we are applying the quantity to one item and that it is applied to the correct item.
 
 Citations:
+
 [1] Category:items with upgrades - the deadlock wiki, https://deadlock.wiki/Category:Items_with_upgrades (accessed Oct. 2, 2026). 
+
 [2] Mark Otto, Jacob Thornton. “Introduction.” · Bootstrap v5.0, getbootstrap.com/docs/5.0/getting-started/introduction/. Accessed 2 Oct. 2026. 
