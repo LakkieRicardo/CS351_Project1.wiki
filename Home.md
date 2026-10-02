@@ -1,0 +1,7 @@
+Link to deployed website: [Google Cloud Link](https://storage.googleapis.com/cs351.lakkie.net/project1/index.html)
+
+Used a React Single-Page Application, tracked the current page using the state. I used the Tic-Tac-Toe demo project as the base template for my project.
+
+I used Bootstrap 5 for much of the page layout to stylize the home page, store catalog, etc. I went with a flex layout for the main store layout because I felt that it would give the most natural flow and was the latest CSS technology that I could use. I tried to keep as much styling within Bootstrap rather than writing my CSS class definitions, although it did require a lot of styling to keep it formatted correctly and how I wanted it to be.
+
+I did use Copilot to help me write much of the boilerplate code on top of copying much of what we did from the earlier lab projects. This website looks very similar to the React Tic-Tac-Toe demo project because this project was actually initialized as a copy of that Tic-Tac-Toe project. I then cleared out the App and started by creating ProductList and ProductCard components, which I sorted under the "components" directory because they could theoretically be utilized in other places other than just the shop page.
